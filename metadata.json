@@ -1,0 +1,6 @@
+{
+  "name": "Rivex",
+  "description": "Risk & Revenue Mapping SaaS for Banking CRM with eKYC, eLoan, eFinancials modules, unified customer 360 profiles, risk assessments, and a bank administration console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

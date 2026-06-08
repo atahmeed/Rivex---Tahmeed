@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-900: #2D4A2B;
+  --color-primary-800: #3A5A40;
+  --color-primary-700: #5A8050;
+  --color-primary-500: #7FB069;
+  --color-primary-300: #A3B18A;
+  --color-primary-100: #EDF4E6;
+  --color-olive-700: #7B8A52;
+  --color-olive-300: #C2C8A3;
+  --color-cream: #F5F1E3;
+  --color-success-700: #2E7D32;
+  --color-success-100: #E8F5E9;
+  --color-warning-700: #D97706;
+  --color-warning-100: #FEF3C7;
+  --color-danger-700: #B91C1C;
+  --color-danger-100: #FEE2E2;
+  --color-info-700: #0E7490;
+  --color-info-100: #CFFAFE;
+  
+  --color-neutral-900: #1F2521;
+  --color-neutral-700: #3F4A40;
+  --color-neutral-500: #73807A;
+  --color-neutral-300: #CDD3CC;
+  --color-neutral-100: #F4F7F1;
+  --color-neutral-50: #FAFCF8;
+  --color-white: #FFFFFF;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F4F7F1; /* Off-white with green tint */
+  color: #1F2521; /* Near-black with green tint */
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #A3B18A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7FB069;
+}
+
